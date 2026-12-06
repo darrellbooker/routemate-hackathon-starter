@@ -1,0 +1,13 @@
+{
+  "name": "Hackathon Starter (Node 22 + Postgres 16)",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "forwardPorts": [3000],
+  "postCreateCommand": "(npm install -g @github/copilot || true); if [ -f package.json ]; then npm ci || npm install; fi",
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot", "GitHub.copilot-chat"]
+    }
+  }
+}
